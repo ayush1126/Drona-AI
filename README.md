@@ -34,7 +34,7 @@ Drona AI is an intelligent interview simulation platform that leverages Large La
 - Not a replacement for human interviewers
 
 ## 🌐 Live Demo
-👉 https://github.com/ayush1126/Drona-AI/tree/main#
+👉 https://drona-ai-aq2tcnbvi3myvqhuzougyh.streamlit.app/
 
 ## 📄 Future Improvements
 - Multi-round interview scoring
